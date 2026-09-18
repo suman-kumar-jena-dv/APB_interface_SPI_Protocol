@@ -1,0 +1,14 @@
+*.swp
+*.swo
+*.swn
+*.swm
+sim/work/
+sim/covhtmlreport/
+*.log
+*.wlf
+*.vcd
+*.ucdb
+sim/mem_cov2
+sim/mem_cov3
+sim/mem_cov4
+sim/modelsim.ini
